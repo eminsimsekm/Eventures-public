@@ -1,0 +1,524 @@
+[
+  {
+    "symbol": "SPY",
+    "kind": "etf",
+    "name": "State Street SPDR S&P 500 ETF",
+    "sector": "Endeks fonu"
+  },
+  {
+    "symbol": "QQQ",
+    "kind": "etf",
+    "name": "Invesco QQQ Trust (Nasdaq-100)",
+    "sector": "Endeks fonu"
+  },
+  {
+    "symbol": "AAPL",
+    "kind": "stock",
+    "name": "Apple Inc.",
+    "sector": "Teknoloji donanımı"
+  },
+  {
+    "symbol": "KLAR",
+    "kind": "stock",
+    "name": "Klarna Group plc",
+    "sector": "Fintek"
+  },
+  {
+    "symbol": "NTSK",
+    "kind": "stock",
+    "name": "Netskope, Inc.",
+    "sector": "Siber güvenlik"
+  },
+  {
+    "symbol": "BABA",
+    "kind": "stock",
+    "name": "Alibaba Group Holding Limited",
+    "sector": "E-ticaret / Çin"
+  },
+  {
+    "symbol": "LULU",
+    "kind": "stock",
+    "name": "lululemon athletica inc.",
+    "sector": "Perakende / giyim"
+  },
+  {
+    "symbol": "PANW",
+    "kind": "stock",
+    "name": "Palo Alto Networks, Inc.",
+    "sector": "Siber güvenlik"
+  },
+  {
+    "symbol": "CRWD",
+    "kind": "stock",
+    "name": "CrowdStrike Holdings, Inc.",
+    "sector": "Siber güvenlik"
+  },
+  {
+    "symbol": "ZS",
+    "kind": "stock",
+    "name": "Zscaler, Inc.",
+    "sector": "Siber güvenlik"
+  },
+  {
+    "symbol": "RKLB",
+    "kind": "stock",
+    "name": "Rocket Lab Corporation",
+    "sector": "Uzay / savunma"
+  },
+  {
+    "symbol": "IONQ",
+    "kind": "stock",
+    "name": "IonQ, Inc.",
+    "sector": "Kuantum bilişim"
+  },
+  {
+    "symbol": "NVDA",
+    "kind": "stock",
+    "name": "NVIDIA Corporation",
+    "sector": "Yarı iletken"
+  },
+  {
+    "symbol": "XU100.IS",
+    "kind": "index",
+    "name": "BIST 100",
+    "sector": "Endeks"
+  },
+  {
+    "symbol": "THYAO.IS",
+    "kind": "stock",
+    "name": "Türk Hava Yolları",
+    "sector": "Havacılık"
+  },
+  {
+    "symbol": "ASELS.IS",
+    "kind": "stock",
+    "name": "Aselsan",
+    "sector": "Savunma"
+  },
+  {
+    "symbol": "MSFT",
+    "kind": "stock",
+    "name": "Microsoft Corporation",
+    "sector": "Yazılım"
+  },
+  {
+    "symbol": "GOOGL",
+    "kind": "stock",
+    "name": "Alphabet Inc.",
+    "sector": "İnternet"
+  },
+  {
+    "symbol": "AMZN",
+    "kind": "stock",
+    "name": "Amazon.com, Inc.",
+    "sector": "E-ticaret"
+  },
+  {
+    "symbol": "META",
+    "kind": "stock",
+    "name": "Meta Platforms, Inc.",
+    "sector": "İnternet"
+  },
+  {
+    "symbol": "TSLA",
+    "kind": "stock",
+    "name": "Tesla, Inc.",
+    "sector": "Otomotiv"
+  },
+  {
+    "symbol": "AVGO",
+    "kind": "stock",
+    "name": "Broadcom Inc.",
+    "sector": "Yarı iletken"
+  },
+  {
+    "symbol": "AMD",
+    "kind": "stock",
+    "name": "Advanced Micro Devices, Inc.",
+    "sector": "Yarı iletken"
+  },
+  {
+    "symbol": "TSM",
+    "kind": "stock",
+    "name": "Taiwan Semiconductor Manufacturing",
+    "sector": "Yarı iletken"
+  },
+  {
+    "symbol": "INTC",
+    "kind": "stock",
+    "name": "Intel Corporation",
+    "sector": "Yarı iletken"
+  },
+  {
+    "symbol": "ORCL",
+    "kind": "stock",
+    "name": "Oracle Corporation",
+    "sector": "Yazılım"
+  },
+  {
+    "symbol": "CRM",
+    "kind": "stock",
+    "name": "Salesforce, Inc.",
+    "sector": "Yazılım"
+  },
+  {
+    "symbol": "ADBE",
+    "kind": "stock",
+    "name": "Adobe Inc.",
+    "sector": "Yazılım"
+  },
+  {
+    "symbol": "NFLX",
+    "kind": "stock",
+    "name": "Netflix, Inc.",
+    "sector": "Medya"
+  },
+  {
+    "symbol": "PLTR",
+    "kind": "stock",
+    "name": "Palantir Technologies Inc.",
+    "sector": "Yazılım"
+  },
+  {
+    "symbol": "UBER",
+    "kind": "stock",
+    "name": "Uber Technologies, Inc.",
+    "sector": "İnternet"
+  },
+  {
+    "symbol": "SHOP",
+    "kind": "stock",
+    "name": "Shopify Inc.",
+    "sector": "E-ticaret"
+  },
+  {
+    "symbol": "COIN",
+    "kind": "stock",
+    "name": "Coinbase Global, Inc.",
+    "sector": "Fintek"
+  },
+  {
+    "symbol": "PYPL",
+    "kind": "stock",
+    "name": "PayPal Holdings, Inc.",
+    "sector": "Fintek"
+  },
+  {
+    "symbol": "V",
+    "kind": "stock",
+    "name": "Visa Inc.",
+    "sector": "Finans"
+  },
+  {
+    "symbol": "MA",
+    "kind": "stock",
+    "name": "Mastercard Incorporated",
+    "sector": "Finans"
+  },
+  {
+    "symbol": "JPM",
+    "kind": "stock",
+    "name": "JPMorgan Chase & Co.",
+    "sector": "Banka"
+  },
+  {
+    "symbol": "BAC",
+    "kind": "stock",
+    "name": "Bank of America Corporation",
+    "sector": "Banka"
+  },
+  {
+    "symbol": "GS",
+    "kind": "stock",
+    "name": "The Goldman Sachs Group, Inc.",
+    "sector": "Banka"
+  },
+  {
+    "symbol": "BRK.B",
+    "kind": "stock",
+    "name": "Berkshire Hathaway Inc.",
+    "sector": "Holding"
+  },
+  {
+    "symbol": "XOM",
+    "kind": "stock",
+    "name": "Exxon Mobil Corporation",
+    "sector": "Enerji"
+  },
+  {
+    "symbol": "CVX",
+    "kind": "stock",
+    "name": "Chevron Corporation",
+    "sector": "Enerji"
+  },
+  {
+    "symbol": "JNJ",
+    "kind": "stock",
+    "name": "Johnson & Johnson",
+    "sector": "Sağlık"
+  },
+  {
+    "symbol": "LLY",
+    "kind": "stock",
+    "name": "Eli Lilly and Company",
+    "sector": "Sağlık"
+  },
+  {
+    "symbol": "UNH",
+    "kind": "stock",
+    "name": "UnitedHealth Group Incorporated",
+    "sector": "Sağlık"
+  },
+  {
+    "symbol": "PFE",
+    "kind": "stock",
+    "name": "Pfizer Inc.",
+    "sector": "Sağlık"
+  },
+  {
+    "symbol": "NVO",
+    "kind": "stock",
+    "name": "Novo Nordisk A/S",
+    "sector": "Sağlık"
+  },
+  {
+    "symbol": "KO",
+    "kind": "stock",
+    "name": "The Coca-Cola Company",
+    "sector": "Tüketim"
+  },
+  {
+    "symbol": "PEP",
+    "kind": "stock",
+    "name": "PepsiCo, Inc.",
+    "sector": "Tüketim"
+  },
+  {
+    "symbol": "WMT",
+    "kind": "stock",
+    "name": "Walmart Inc.",
+    "sector": "Perakende"
+  },
+  {
+    "symbol": "COST",
+    "kind": "stock",
+    "name": "Costco Wholesale Corporation",
+    "sector": "Perakende"
+  },
+  {
+    "symbol": "MCD",
+    "kind": "stock",
+    "name": "McDonald's Corporation",
+    "sector": "Tüketim"
+  },
+  {
+    "symbol": "NKE",
+    "kind": "stock",
+    "name": "NIKE, Inc.",
+    "sector": "Perakende / giyim"
+  },
+  {
+    "symbol": "DIS",
+    "kind": "stock",
+    "name": "The Walt Disney Company",
+    "sector": "Medya"
+  },
+  {
+    "symbol": "BA",
+    "kind": "stock",
+    "name": "The Boeing Company",
+    "sector": "Uzay / savunma"
+  },
+  {
+    "symbol": "SMCI",
+    "kind": "stock",
+    "name": "Super Micro Computer, Inc.",
+    "sector": "Teknoloji donanımı"
+  },
+  {
+    "symbol": "DIA",
+    "kind": "etf",
+    "name": "SPDR Dow Jones Industrial Average ETF",
+    "sector": "Endeks fonu"
+  },
+  {
+    "symbol": "IWM",
+    "kind": "etf",
+    "name": "iShares Russell 2000 ETF",
+    "sector": "Endeks fonu"
+  },
+  {
+    "symbol": "GLD",
+    "kind": "etf",
+    "name": "SPDR Gold Shares",
+    "sector": "Emtia fonu"
+  },
+  {
+    "symbol": "AKBNK.IS",
+    "kind": "stock",
+    "name": "Akbank",
+    "sector": ""
+  },
+  {
+    "symbol": "ALARK.IS",
+    "kind": "stock",
+    "name": "Alarko Holding",
+    "sector": ""
+  },
+  {
+    "symbol": "ARCLK.IS",
+    "kind": "stock",
+    "name": "Arçelik",
+    "sector": ""
+  },
+  {
+    "symbol": "ASTOR.IS",
+    "kind": "stock",
+    "name": "Astor Enerji",
+    "sector": ""
+  },
+  {
+    "symbol": "BIMAS.IS",
+    "kind": "stock",
+    "name": "BİM Birleşik Mağazalar",
+    "sector": ""
+  },
+  {
+    "symbol": "DOAS.IS",
+    "kind": "stock",
+    "name": "Doğuş Otomotiv",
+    "sector": ""
+  },
+  {
+    "symbol": "EKGYO.IS",
+    "kind": "stock",
+    "name": "Emlak Konut GYO",
+    "sector": ""
+  },
+  {
+    "symbol": "ENKAI.IS",
+    "kind": "stock",
+    "name": "Enka İnşaat",
+    "sector": ""
+  },
+  {
+    "symbol": "EREGL.IS",
+    "kind": "stock",
+    "name": "Ereğli Demir Çelik",
+    "sector": ""
+  },
+  {
+    "symbol": "FROTO.IS",
+    "kind": "stock",
+    "name": "Ford Otosan",
+    "sector": ""
+  },
+  {
+    "symbol": "GARAN.IS",
+    "kind": "stock",
+    "name": "Garanti BBVA",
+    "sector": ""
+  },
+  {
+    "symbol": "GUBRF.IS",
+    "kind": "stock",
+    "name": "Gübre Fabrikaları",
+    "sector": ""
+  },
+  {
+    "symbol": "HEKTS.IS",
+    "kind": "stock",
+    "name": "Hektaş",
+    "sector": ""
+  },
+  {
+    "symbol": "ISCTR.IS",
+    "kind": "stock",
+    "name": "İş Bankası (C)",
+    "sector": ""
+  },
+  {
+    "symbol": "KCHOL.IS",
+    "kind": "stock",
+    "name": "Koç Holding",
+    "sector": ""
+  },
+  {
+    "symbol": "KONTR.IS",
+    "kind": "stock",
+    "name": "Kontrolmatik",
+    "sector": ""
+  },
+  {
+    "symbol": "KRDMD.IS",
+    "kind": "stock",
+    "name": "Kardemir (D)",
+    "sector": ""
+  },
+  {
+    "symbol": "MGROS.IS",
+    "kind": "stock",
+    "name": "Migros",
+    "sector": ""
+  },
+  {
+    "symbol": "PETKM.IS",
+    "kind": "stock",
+    "name": "Petkim",
+    "sector": ""
+  },
+  {
+    "symbol": "PGSUS.IS",
+    "kind": "stock",
+    "name": "Pegasus",
+    "sector": ""
+  },
+  {
+    "symbol": "SAHOL.IS",
+    "kind": "stock",
+    "name": "Sabancı Holding",
+    "sector": ""
+  },
+  {
+    "symbol": "SASA.IS",
+    "kind": "stock",
+    "name": "SASA Polyester",
+    "sector": ""
+  },
+  {
+    "symbol": "SISE.IS",
+    "kind": "stock",
+    "name": "Şişecam",
+    "sector": ""
+  },
+  {
+    "symbol": "TCELL.IS",
+    "kind": "stock",
+    "name": "Turkcell",
+    "sector": ""
+  },
+  {
+    "symbol": "TOASO.IS",
+    "kind": "stock",
+    "name": "Tofaş",
+    "sector": ""
+  },
+  {
+    "symbol": "TTKOM.IS",
+    "kind": "stock",
+    "name": "Türk Telekom",
+    "sector": ""
+  },
+  {
+    "symbol": "TUPRS.IS",
+    "kind": "stock",
+    "name": "Tüpraş",
+    "sector": ""
+  },
+  {
+    "symbol": "YKBNK.IS",
+    "kind": "stock",
+    "name": "Yapı Kredi",
+    "sector": ""
+  }
+]
